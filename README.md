@@ -23,6 +23,9 @@ An addon for **Postal III Ultrapatch Angel** that fixes mouse lag, crashes, fram
 - Character shadows follow the sun and are darker and longer. On many maps they pointed straight down and were hardly visible.
 - The Dude's legs no longer stick through his coat, even on fast turns. The game has a coat collision, but it was switched off and had two mistakes in its data. This patch replaces it.
 
+**HUD**
+- Ammo, health, the selected item, the objective list and the notification icon had a fixed pixel size, so they were tiny above 1080p. They now follow the resolution automatically, for example 133% at 2560x1440.
+
 **Memory**
 - Checks that `p3.exe` can use 4 GB of memory. The Ultrapatch Angel `p3.exe` I tested already can. If the flag is ever missing, the patch sets it in the file and keeps a backup.
 
@@ -39,15 +42,17 @@ There is nothing else to install.
 1. Close the game.
 2. Download the zip from [Releases](../../releases).
 3. Extract it into the Postal III folder, the one with `p3.exe`. The three files belong in `p3\addons`.
-4. Start the game. `p3\addons\p3rawinput.log` lists which fixes are on.
+4. Start the game. `p3\addons\frankpatch.log` lists which fixes are on.
 
 The very first start is still in full screen for a moment. From the second start on, the game opens as a window right away.
 
-**Uninstall:** delete the `p3rawinput.*` files from `p3\addons`, then choose full screen again in the game's video options if you want it.
+**Updating from 1.0.0:** delete the old `p3rawinput.*` files from `p3\addons` first. The patch is now called `frankpatch`, and it stays off while the old one is still there.
+
+**Uninstall:** delete the `frankpatch.*` files from `p3\addons`, then choose full screen again in the game's video options if you want it.
 
 ## Settings
 
-Everything can be switched off in `p3\addons\p3rawinput.ini` (0 = off). Restart the game afterwards.
+Everything can be switched off in `p3\addons\frankpatch.ini` (0 = off). Restart the game afterwards.
 
 | Setting | What it does |
 |---|---|
@@ -57,6 +62,8 @@ Everything can be switched off in `p3\addons\p3rawinput.ini` (0 = off). Restart 
 | `LoadFix` | crash while loading |
 | `Patch4GB` | 4 GB check |
 | `MenuScanFix` | cached menu search |
+| `HudScaleFix` | HUD size follows the resolution automatically |
+| `HudScale` | optional extra HUD size in percent, 50-300 |
 | `VideoMaxFps`, `VideoLockFps` | video frame rate |
 | `DynamicShadows` | shadows |
 | `CoatFix`, `CoatRadius` | coat; the radius is in percent |
