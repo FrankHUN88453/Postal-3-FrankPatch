@@ -22,6 +22,12 @@ An addon for **Postal III Ultrapatch Angel** that fixes mouse lag, crashes, fram
 **Visuals**
 - Character shadows follow the sun and are darker and longer. On many maps they pointed straight down and were hardly visible.
 - The Dude's legs no longer stick through his coat, even on fast turns. The game has a coat collision, but it was switched off and had two mistakes in its data. This patch replaces it.
+- The Dude's left hand stays on the M16 and the other long guns when he changes direction. The game's animations contain a wrong hand correction that threw the hand off the gun, sometimes even behind his back.
+- The impact effects of bullets and melee weapons (smoke, chips, sparks, blood) are 75% of their size.
+
+**Sound**
+- Fire extinguishers have their sounds: metal impacts when hit, a hiss while leaking (it was the hum of the Segway) and a bang when they explode. The explosion effect is a quarter of its size, it used to fill the whole room. The patch only connects sounds that the game already contains.
+- Punching with bare hands no longer makes the smoke, sparks and impact sound of a bullet, nor the hit effect on people. Only the game's own punch sound is heard. Damage and other melee weapons are unchanged.
 
 **HUD**
 - Ammo, health, the selected item, the objective list and the notification icon had a fixed pixel size, so they were tiny above 1080p. They now follow the resolution automatically, for example 133% at 2560x1440.
@@ -52,7 +58,7 @@ The very first start is still in full screen for a moment. From the second start
 
 ## Settings
 
-Everything can be switched off in `p3\addons\frankpatch.ini` (0 = off). Restart the game afterwards.
+Most fixes can be switched off in `p3\addons\frankpatch.ini` (0 = off). The left hand, fire extinguisher, punch and impact effect changes have no setting. Restart the game afterwards.
 
 | Setting | What it does |
 |---|---|
@@ -73,6 +79,7 @@ Everything can be switched off in `p3\addons\frankpatch.ini` (0 = off). Restart 
 
 ## Known issues
 
+- One of my test starts crashed in `Server.dll` while the map was loading. I have not found the cause, and it did not happen again.
 - If you minimise the game during the first seconds of start-up, the picture can stay black. Normal Alt+Tab is fine.
 - There is a rare crash in `p3soundchannelsexpanded.dll`, another addon that comes with Ultrapatch Angel. I have not found its cause.
 - After a game update a fix may not recognise the code any more. It then turns itself off and says so in the log.
